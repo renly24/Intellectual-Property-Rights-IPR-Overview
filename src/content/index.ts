@@ -5,6 +5,7 @@ import copyright3 from "./copyright/chapter3.json";
 import copyright4 from "./copyright/chapter4.json";
 import copyright5 from "./copyright/chapter5.json";
 import copyright6 from "./copyright/chapter6.json";
+import copyright7 from "./copyright/chapter7.json";
 import cyber1 from "./cyber/chapter1.json";
 import cyber2 from "./cyber/chapter2.json";
 
@@ -41,8 +42,8 @@ export const COURSES: Record<CourseId, Course> = {
       "高校「情報Ⅰ」・共通テスト対策。著作権を中心とした知的財産権と、プライバシー権・個人情報を、ドラッグ・スワイプ・タップで手を動かしながら学ぶ教育用アプリ",
     mark: "copyright",
     storageKey: "edu-copyright-progress-v1",
-    chapters: [copyright1, copyright2, copyright3, copyright4, copyright5, copyright6] as Chapter[],
-    planned: [{ id: 7, title: "総合演習（共通テスト形式）" }],
+    chapters: [copyright1, copyright2, copyright3, copyright4, copyright5, copyright6, copyright7] as Chapter[],
+    planned: [],
   },
   cyber: {
     id: "cyber",

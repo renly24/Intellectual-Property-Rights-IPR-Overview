@@ -15,6 +15,8 @@ export type CheckBlock = {
   explanation: string;
   /** 根拠条文など（任意） */
   ref?: string;
+  /** 小問の見出し（省略時は「予想してみよう」。総合演習では「問1」など） */
+  label?: string;
 };
 
 export type ParagraphBlock = { type: "p"; text: string };
