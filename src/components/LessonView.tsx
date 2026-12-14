@@ -149,7 +149,7 @@ function Block({
         sx={{ display: "flex", alignItems: "center", gap: 1, color: COLORS.blue, fontWeight: 700, fontSize: "0.9rem" }}
       >
         <HelpOutlineRounded fontSize="small" />
-        予想してみよう
+        {block.label ?? "予想してみよう"}
       </Box>
       <Typography sx={{ fontSize: "1.15rem", fontWeight: 700, lineHeight: 1.7 }}>{block.question}</Typography>
       <ChoiceButtons
