@@ -8,6 +8,7 @@ import copyright6 from "./copyright/chapter6.json";
 import copyright7 from "./copyright/chapter7.json";
 import cyber1 from "./cyber/chapter1.json";
 import cyber2 from "./cyber/chapter2.json";
+import cyber3 from "./cyber/chapter3.json";
 
 /**
  * 教材（コース）。1つのリポジトリから、知的財産系とサイバー犯罪系の2つの教材を別々に書き出す。
@@ -54,7 +55,7 @@ export const COURSES: Record<CourseId, Course> = {
     mark: "lock",
     // 章の並びを変えたので v2 にする（v1 の記録は別の章の記録になってしまうため使わない）
     storageKey: "edu-cyber-progress-v2",
-    chapters: [cyber1, cyber2] as Chapter[],
+    chapters: [cyber1, cyber2, cyber3] as Chapter[],
     planned: [],
   },
 };
